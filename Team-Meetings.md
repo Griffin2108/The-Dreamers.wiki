@@ -1,10 +1,10 @@
-# 9/16/20
+# 9/08/23
 ### Absent
 _None_
 
 ## Meeting Summary
 #### What have you done?
-Decided on project concept
+Decided on the project concept
 
 #### What are you working on?
 Project proposal
